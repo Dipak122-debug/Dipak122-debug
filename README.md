@@ -61,7 +61,7 @@
 ---
 
 ## 🔥 Featured Projects
-- 🚀 **Expense tracking Spring Boot Service**
+- 🚀 **Enterrpise AI Knowledge Assistant**
 - 🏨 **Hotel Booking Microservices System**
 ---
 
