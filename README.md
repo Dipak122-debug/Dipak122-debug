@@ -7,7 +7,7 @@
 ---
 
 ## 🚀 About Me
-- 💻 Backend-focused Engineer with **4+ years of experience**
+- 💻 Backend-focused Engineer with **5+ years of experience**
 - ⚙️ Building scalable systems using **Java, Spring Boot, Microservices, Kafka**
 - 🌐 Also working with **Angular & React**
 - 🧠 Strong in **DSA, System Design & Distributed Systems**
